@@ -1,0 +1,23 @@
+[
+    {
+        "nombre": "my dress-up darling",
+        "estado": "terminado",
+        "favorito": true,
+        "portada": "portadas/my_dress-up_darling.jpeg",
+        "calificacion": 10
+    },
+    {
+        "nombre": "JuJutsu Kaisen",
+        "estado": "pendiente",
+        "favorito": false,
+        "portada": "portadas/JuJutsu_Kaisen.jpeg",
+        "calificacion": 0
+    },
+    {
+        "nombre": "spy x family",
+        "estado": "terminado",
+        "favorito": false,
+        "portada": "portadas/spy_x_family.jpeg",
+        "calificacion": 8
+    }
+]
